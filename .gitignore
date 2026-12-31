@@ -1,0 +1,4 @@
+.venv/
+mnist.npz
+__pycache__/
+*.pyc
