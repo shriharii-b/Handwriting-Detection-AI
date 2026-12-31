@@ -102,5 +102,3 @@ I started with individual concepts like neurons, weights and biases, and gradual
 
 There is still a lot left to explore, and I'll keep updating this repository as I make progress.
 ```
-
-**My suggestion:** Keep the README honest and update it as you build new features. Natural project documentation comes from describing what you actually did, what worked, and what you're planning to improve—not from trying to beat AI detectors, which aren't reliable.
