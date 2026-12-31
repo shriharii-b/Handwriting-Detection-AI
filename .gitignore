@@ -1,4 +1,19 @@
+# Virtual environment
 .venv/
-mnist.npz
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Datasets
+mnist.npz
+custom_dataset.npz
+
+# Trained models
+trained_model.npz
+trained_model_backup.npz
+
+# Personal test images
+my_digit.png
+processed_digit.png
+sample_digit.png
